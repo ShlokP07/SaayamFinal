@@ -1,0 +1,24 @@
+cors:
+  allowed:
+    origin: ${CORS_ALLOWED_ORIGIN:http://localhost:5173}
+    methods: ${CORS_ALLOWED_METHODS:GET,POST,PUT,DELETE,OPTIONS}
+    headers: ${CORS_ALLOWED_HEADERS:*}
+    credentials: ${CORS_ALLOWED_CREDENTIALS:true}
+
+spring:
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5432/saayam}
+    username: ${SPRING_DATASOURCE_USERNAME:saayam}
+    password: ${SPRING_DATASOURCE_PASSWORD:saayam}
+  jpa:
+    hibernate:
+      ddl-auto: ${SPRING_JPA_HIBERNATE_DDL_AUTO:update}
+    open-in-view: false
+
+zoom:
+  api:
+    base-url: ${ZOOM_API_BASE_URL:https://api.zoom.us/v2}
+  oauth:
+    account-id: ${ZOOM_OAUTH_ACCOUNT_ID:}
+    client-id: ${ZOOM_OAUTH_CLIENT_ID:}
+    client-secret: ${ZOOM_OAUTH_CLIENT_SECRET:}
